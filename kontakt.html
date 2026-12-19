@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt – Klet sedmih</title>
+    <meta name="description" content="Stopite v stik z organizacijo Klet sedmih na Ptuju prek kontaktnega obrazca.">
+    <meta property="og:title" content="Kontakt – Klet sedmih">
+    <meta property="og:description" content="Stopite v stik z organizacijo Klet sedmih na Ptuju prek kontaktnega obrazca.">
+    <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+
+    <header class="glava">
+        <div class="vsebnik glava-notranjost">
+            <a href="index.html" class="znamka">Klet sedmih</a>
+            <nav class="meni">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="preference.html">Preference</a>
+                <a href="kontakt.html" class="trenutna">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="vsebnik glavni-del">
+        <div class="glava-strani">
+            <span class="nadnaslov">POŠLJITE SPOROČILO</span>
+            <h1>Kontakt</h1>
+        </div>
+
+        <form class="obrazec" action="mailto:info@kletsedmih.si" method="post" enctype="text/plain">
+            <div class="polje">
+                <label for="ime">Ime</label>
+                <input type="text" id="ime" name="ime" required placeholder="Vnesi svoje ime">
+            </div>
+
+            <div class="polje">
+                <label for="epolta">E-pošta</label>
+                <input type="email" id="epolta" name="epolta" required placeholder="ime@primer.si">
+            </div>
+
+            <div class="polje">
+                <label for="sporocilo">Sporočilo</label>
+                <textarea id="sporocilo" name="sporocilo" rows="5" placeholder="Napiši svoje sporočilo..."></textarea>
+            </div>
+
+            <button type="submit" class="gumb-glavni">Pošlji sporočilo</button>
+        </form>
+    </main>
+
+    <footer class="noga">
+        <div class="vsebnik noga-notranjost">
+            <p>Maja Horvat · Klet sedmih, Ptuj</p>
+            <nav class="meni-noga">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="preference.html">Preference</a>
+                <a href="kontakt.html" class="trenutna">Kontakt</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
